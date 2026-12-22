@@ -1,5 +1,5 @@
 people=int(input("참석자의 수를 입력하시오: "))
 print()
-print("치킨의 수: "+str(people))
+print("치킨의 수:",people)
 print("맥주의 수: "+str(2*people))
-print("케익의 수: "+str(4*people))
+print("케익의 수: {}마리".format(4*people))
