@@ -2,14 +2,14 @@ a = float(input("첫 번째 값(a) 입력>> "))
 b = float(input("두 번째 값(b) 입력>> "))
 c = float(input("세 번째 값(c) 입력>> "))
 
-square = a ** 2
-rectangle = a * b
-triangle = b * c / 2
-parallelogram = b * c
-trapezoid = c * (a + b) / 2
-box = 2 * a * b + 2 * a * c + 2 * b * c
-cube = 6 * a ** 2
-ring = 3.14 * (a ** 2 - b ** 2)
+square=a**2
+rectangle=a*b
+triangle=b*c/2
+parallelogram=b*c
+trapezoid=c*(a+b)/2
+box=2*a*b+2*a*c+2*b*c
+cube=6*a**2
+ring=3.14*(a**2-b**2)
 
 print("Square의 한변의 길이는 {} 이고, 넓이는 {}".format(a, square))
 print("Rectangle의 가로 {}, 세로 {}이고, 넓이는 {}".format(a, b, rectangle))
